@@ -1,0 +1,14 @@
+C:\Users\Legion\source\repos\calculator.cs\calculator.cs\bin\Debug\net10.0\calculator.cs.exe
+C:\Users\Legion\source\repos\calculator.cs\calculator.cs\bin\Debug\net10.0\calculator.cs.deps.json
+C:\Users\Legion\source\repos\calculator.cs\calculator.cs\bin\Debug\net10.0\calculator.cs.runtimeconfig.json
+C:\Users\Legion\source\repos\calculator.cs\calculator.cs\bin\Debug\net10.0\calculator.cs.dll
+C:\Users\Legion\source\repos\calculator.cs\calculator.cs\bin\Debug\net10.0\calculator.cs.pdb
+C:\Users\Legion\source\repos\calculator.cs\calculator.cs\obj\Debug\net10.0\calculator.cs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Legion\source\repos\calculator.cs\calculator.cs\obj\Debug\net10.0\calculator.cs.AssemblyInfoInputs.cache
+C:\Users\Legion\source\repos\calculator.cs\calculator.cs\obj\Debug\net10.0\calculator.cs.AssemblyInfo.cs
+C:\Users\Legion\source\repos\calculator.cs\calculator.cs\obj\Debug\net10.0\calculator.cs.csproj.CoreCompileInputs.cache
+C:\Users\Legion\source\repos\calculator.cs\calculator.cs\obj\Debug\net10.0\calculator.cs.dll
+C:\Users\Legion\source\repos\calculator.cs\calculator.cs\obj\Debug\net10.0\refint\calculator.cs.dll
+C:\Users\Legion\source\repos\calculator.cs\calculator.cs\obj\Debug\net10.0\calculator.cs.pdb
+C:\Users\Legion\source\repos\calculator.cs\calculator.cs\obj\Debug\net10.0\calculator.cs.genruntimeconfig.cache
+C:\Users\Legion\source\repos\calculator.cs\calculator.cs\obj\Debug\net10.0\ref\calculator.cs.dll
